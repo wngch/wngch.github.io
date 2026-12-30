@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>てくてく街道 — 東海道と甲州街道を歩く道しるべ</title>
+<title>てくてく街道 — 旧街道を歩く道しるべ</title>
 <meta name="description" content="旧街道を、道に沿って歩くための iPhone / Apple Watch アプリ。街道の続く向きと、次の宿場までの距離を示します。">
 <meta property="og:title" content="てくてく街道">
-<meta property="og:description" content="東海道と甲州街道を歩く道しるべ">
+<meta property="og:description" content="旧街道を歩く道しるべ">
 <meta property="og:image" content="https://www.nononono.jp/tekuteku-kaido/img/appicon.png">
 <link rel="icon" type="image/png" href="img/appicon.png">
 <link rel="apple-touch-icon" href="img/appicon.png">
@@ -28,9 +28,12 @@
   .meta{color:var(--muted);font-size:.9rem;margin:.2em 0}
   section{padding:32px 0;border-top:1px solid var(--line)}
   h2{font-size:1.4rem;margin:0 0 .6em}
-  h3{font-size:1.05rem;margin:0 0 .2em}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 32px}
-  .grid p{margin:0}
+  h3{margin:0}
+  .steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 32px;margin:0 0 1.4em;padding:0}
+  .steps li{counter-increment:step;position:relative;padding-left:60px}
+  .steps li::before{content:counter(step);position:absolute;left:0;top:2px;width:44px;height:44px;border-radius:50%;background:var(--shu);color:#fff;font-size:1.3rem;font-weight:700;line-height:44px;text-align:center}
+  .steps h3{font-size:1.25rem}
+  .steps p{margin:0}
   .routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
   .routes a{display:block;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--shu);border-radius:10px;color:var(--ink);text-decoration:none}
   .routes strong{font-size:1.15rem}
@@ -48,7 +51,7 @@
   <header class="hero">
     <div class="hero-copy">
       <div class="brand"><img src="img/appicon.png" alt="" width="60" height="60"><h1>てくてく街道</h1></div>
-      <p class="tagline">東海道と甲州街道を歩く道しるべ</p>
+      <p class="tagline">旧街道を歩く道しるべ</p>
       <p>街道の続く向きと、次の宿場までの距離を示す、旧街道歩きのためのコンパスです。観光案内も音声案内もありません。景色を見ながら、静かに歩けます。</p>
       <p class="soon">App Store で近日公開</p>
       <p class="meta">iPhone（iOS 17 以降）・Apple Watch（watchOS 10 以降）<br>¥600 の買い切り。アプリ内課金と広告はありません。</p>
@@ -58,6 +61,7 @@
 
   <section>
     <h2>歩ける街道</h2>
+    <p>いまは東海道と甲州街道に対応しています。ほかの街道も、今後増やしていきます。</p>
     <div class="routes">
       <a href="routes/#tokaido"><strong>東海道</strong><br>日本橋〜京都 三条大橋　531.5 km<br><span class="meta">ルートを地図で見る</span></a>
       <a href="routes/#koshu"><strong>甲州街道</strong><br>日本橋〜下諏訪　214.0 km<br><span class="meta">ルートを地図で見る</span></a>
@@ -66,14 +70,12 @@
 
   <section>
     <h2>歩き方</h2>
-    <div class="grid">
-      <div><h3>宿場を選ぶ</h3><p>アプリを開くと、近くの宿場が出ます。向かう宿場を選ぶと、案内が始まります。</p></div>
-      <div><h3>矢印の向きに歩く</h3><p>矢印は街道の続く向きを指し、曲がり角の少し手前で、曲がる向きに変わります。距離は街道に沿った道のりです。</p></div>
-      <div><h3>宿場に着く</h3><p>行き先が次の宿場へ切り替わります。そのまま歩き続けられます。</p></div>
-      <div><h3>街道から外れたとき</h3><p>50m を超えて離れた状態が続くと、画面と振動でお知らせします。街道へ戻る徒歩経路を、iPhone の地図で確かめられます。iPhone の振動は、アプリの画面を表示しているときに働きます。</p></div>
-      <div><h3>Apple Watch だけでも</h3><p>iPhone を取り出さなくても、手首を上げれば向きと距離が分かります。離れたときと着いたときは、振動で分かります。</p></div>
-      <div><h3>情報を集めません</h3><p>会員登録も利用状況の解析もありません。街道の案内は、端末の中だけで計算します。</p></div>
-    </div>
+    <ol class="steps" role="list">
+      <li><h3>宿場を選ぶ</h3><p>近くの宿場から、向かう先を選びます。</p></li>
+      <li><h3>矢印の向きに歩く</h3><p>矢印が、街道の続く向きを指します。</p></li>
+    </ol>
+    <p>宿場に着くと、行き先は次の宿場に変わります。街道から外れたときは、戻る道を案内します。</p>
+    <p>Apple Watch だけでも歩けます。手首を上げると、向きと距離が分かります。</p>
   </section>
 
   <section>
