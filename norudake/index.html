@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>のるだけ — 開くだけで、最寄り駅の発車標</title>
+<meta name="description" content="開くと、現在地の最寄り駅の発車時刻・種別・行先・あと何分かを表示する iPhone アプリ。">
+<meta property="og:title" content="のるだけ">
+<meta property="og:description" content="開くだけ。のるだけ。">
+<meta property="og:image" content="https://www.nononono.jp/norudake/img/appicon.png">
+<link rel="icon" type="image/png" href="img/appicon.png">
+<link rel="apple-touch-icon" href="img/appicon.png">
+<style>
+  :root{--ink:#141821;--muted:#4c5663;--amber:#8f4e00;--paper:#f6f2e9;--card:#fff;--line:#ddd6c7}
+  @media (prefers-color-scheme:dark){:root{--ink:#f4f1ea;--muted:#9aa3ad;--amber:#ffb547;--paper:#0e1116;--card:#171b22;--line:#2b313b}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);line-height:1.8;-webkit-text-size-adjust:100%;
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Helvetica Neue",Arial,sans-serif}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  a{color:var(--amber)}
+  .hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:56px 0 32px}
+  .hero-copy{flex:1 1 320px}
+  .hero img.shot{width:250px;max-width:62vw;height:auto;margin:0 auto;border-radius:22px;border:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand img{border-radius:14px}
+  h1{font-size:2rem;margin:0;line-height:1.3}
+  .tagline{font-size:1.25rem;font-weight:700;margin:.8em 0 .3em}
+  .soon{display:inline-block;margin:.6em 0;padding:8px 18px;border:1px solid var(--amber);border-radius:999px;color:var(--amber);font-weight:700}
+  .meta{color:var(--muted);font-size:.9rem;margin:.2em 0}
+  section{padding:32px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.4rem;margin:0 0 .6em}
+  .shots{display:flex;gap:16px;overflow-x:auto;padding-bottom:12px}
+  .shots img{flex:0 0 auto;width:220px;height:auto;border-radius:18px;border:1px solid var(--line)}
+  footer{border-top:1px solid var(--line);padding:24px 0 56px;color:var(--muted);font-size:.9rem}
+  .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+  .links a{display:inline-flex;align-items:center;min-height:44px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="brand"><img src="img/appicon.png" alt="" width="60" height="60"><h1>のるだけ</h1></div>
+      <p class="tagline">開くだけ。のるだけ。</p>
+      <p>開くと、現在地の最寄り駅の発車標を表示します。発車時刻、種別、行先と、あと何分かが分かります。会員登録も、駅の登録も要りません。</p>
+      <p class="soon">App Store で近日公開</p>
+      <p class="meta">iPhone（iOS 26 以降）<br>無料<br>広告はありません</p>
+    </div>
+    <img class="shot" src="img/iphone-1.jpg" alt="銀座駅の発車標。浅草方面と渋谷方面の次の 3 本ずつの発車時刻、種別、行先、あと何分かを表示している" width="600" height="1304">
+  </header>
+
+  <section>
+    <h2>できること</h2>
+    <ul>
+      <li>最寄り駅の次の電車を、方面ごとに表示します。近くの駅や別の路線には、駅名を押して切り替えます。</li>
+      <li>バスに切り替えると、近くの停留所の発車時刻を表示します。</li>
+      <li>位置情報を使わない場合も、駅名の検索で発車標を表示できます。</li>
+      <li>「次の電車」を、Siri、ショートカット、アクションボタンから呼び出せます。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>画面</h2>
+    <div class="shots" tabindex="0" role="region" aria-label="画面写真">
+      <img src="img/iphone-2.jpg" alt="上野駅の発車標。ライトモードの表示" width="600" height="1304" loading="lazy">
+      <img src="img/iphone-3.jpg" alt="渋谷駅の発車標。ダークモードの表示" width="600" height="1304" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>ご利用の前に</h2>
+    <p>表示するのは時刻表の時刻です。遅延や運休は反映されません。運行情報は、各事業者の公式ページで確認してください。</p>
+    <p>対応しているのは、公共交通オープンデータセンターで時刻表が公開されている事業者です。対応していない駅では、マップで時刻を確認する方法を案内します。</p>
+    <p>JR東日本や大手私鉄など、データの公開期間が限られている事業者は、2027年3月12日以降は表示されなくなります。</p>
+  </section>
+
+  <section>
+    <h2>データの出典</h2>
+    <p>本アプリケーションが利用する公共交通データは、公共交通オープンデータセンターにおいて提供されるものです。公共交通事業者により提供されたデータを元にしていますが、必ずしも正確・完全なものとは限りません。本アプリケーションの表示内容について、公共交通事業者への直接の問合せは行わないでください。お問い合わせは <a href="mailto:support@nononono.jp">support@nononono.jp</a> にお願いします。</p>
+    <p>本アプリは、公共交通事業者および公共交通オープンデータ協議会の公式アプリではありません。事業者ごとの出典は、アプリの［出典について］に表示しています。</p>
+  </section>
+
+  <section>
+    <h2>利用条件</h2>
+    <p>本アプリが公共交通オープンデータセンターから受信したデータを、本アプリの外部へ抽出し、または利用することを禁止します。</p>
+    <p>本アプリの逆コンパイル、逆アセンブル、改変、通信の解析その他のリバースエンジニアリングを禁止します。</p>
+  </section>
+
+  <footer>
+    <div class="links"><a href="privacy/">プライバシーポリシー</a><a href="support/">サポート</a><a href="/">nononono.jp</a></div>
+    © 2026 nononono.jp
+  </footer>
+</div>
+</body>
+</html>
