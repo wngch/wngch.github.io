@@ -26,6 +26,7 @@ h1{font-size:1rem;margin:0;font-weight:600;color:var(--muted)}
 #sections .name{font-weight:600}
 #sections .km{white-space:nowrap;font-variant-numeric:tabular-nums}
 #sections .sub{grid-column:1/-1;color:var(--muted);font-size:.82rem}
+#sections .total{display:inline-block;white-space:nowrap}
 .notes{margin-top:28px;font-size:.9rem}
 .notes h2{font-size:1rem;margin:1.6em 0 .2em}
 .notes details p{font-size:.78rem;overflow-wrap:anywhere}

@@ -97,13 +97,17 @@ async function show(id) {
     for (const [className, text] of [
       ['name', `${from.name} → ${to.name}`],
       ['km', km(section.m)],
-      ['sub', `${from.reading} → ${to.reading}・起点から\u00a0${km(walked)}`],
+      ['sub', `${from.reading} → ${to.reading}　`],
     ]) {
       const span = document.createElement('span');
       span.className = className;
       span.textContent = text;
       button.append(span);
     }
+    const total = document.createElement('span');
+    total.className = 'total';
+    total.textContent = `起点から ${km(walked)}`;
+    button.lastChild.append(total);
     button.addEventListener('click', () => select(i));
     const item = document.createElement('li');
     item.append(button);
