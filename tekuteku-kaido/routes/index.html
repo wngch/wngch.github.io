@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>東海道と甲州街道のルート — てくてく街道</title>
+<meta name="description" content="てくてく街道に収録している東海道（日本橋〜京都 三条大橋）と甲州街道（日本橋〜下諏訪）の道筋を、宿場ごとに地図で見られます。">
+<link rel="icon" type="image/png" href="../img/appicon.png">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="routes.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../"><img src="../img/appicon.png" alt="" width="28" height="28">てくてく街道</a>
+  <h1>街道のルート</h1>
+</header>
+
+<main>
+  <div class="map-area">
+    <div id="map" role="region" aria-label="街道の地図"></div>
+  </div>
+  <section class="panel" aria-label="街道と区間">
+    <div class="tabs" role="group" aria-label="街道">
+      <button type="button" data-kaido="tokaido" aria-pressed="true">東海道</button>
+      <button type="button" data-kaido="koshu" aria-pressed="false">甲州街道</button>
+    </div>
+    <p id="summary" aria-live="polite">読み込んでいます…</p>
+    <button type="button" id="whole">全体を表示</button>
+    <ol id="sections"></ol>
+
+    <div class="notes">
+      <p>アプリ「<a href="../">てくてく街道</a>」が案内する道筋です。宿場の印は、アプリが到着の目標にしている街道上の地点で、本陣跡などから離れていることがあります。</p>
+      <p>道順は古い街道をもとにしていますが、実際に歩くときは、現地の標識と通行規制を優先してください。東海道の宮〜桑名は、佐屋街道を経て、橋を渡る道を通ります。</p>
+      <h2>出典</h2>
+      <p>街道のデータ: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>。このページの街道データ（<a href="data/tokaido.json">東海道</a>・<a href="data/koshu.json">甲州街道</a>）は、<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> の条件で利用できます。</p>
+      <p>背景の地図: <a href="https://maps.gsi.go.jp/development/ichiran.html">地理院タイル</a>（国土地理院）。地図を表示すると、国土地理院のサーバーと通信します。</p>
+      <details>
+        <summary>縮小した地図と写真の出典</summary>
+        <p lang="en">The bathymetric contours are derived from those contained within the GEBCO Digital Atlas, published by the BODC on behalf of IOC and IHO (2003) (https://www.gebco.net) <span lang="ja">海上保安庁許可第292502号（水路業務法第25条に基づく類似刊行物）</span></p>
+        <p lang="en">Shoreline data is derived from: United States. National Imagery and Mapping Agency. "Vector Map Level 0 (VMAP0)." Bethesda, MD: Denver, CO: The Agency; USGS Information Services, 1997.</p>
+        <p>データソース：Landsat8画像（GSI,TSIC,GEO Grid/AIST）, Landsat8画像（courtesy of the U.S. Geological Survey）, 海底地形（GEBCO）</p>
+        <p lang="en">Images on <span lang="ja">世界衛星モザイク画像</span> obtained from site https://lpdaac.usgs.gov/data_access maintained by the NASA Land Processes Distributed Active Archive Center (LP DAAC), USGS/Earth Resources Observation and Science (EROS) Center, Sioux Falls, South Dakota, (Year). Source of image data product.</p>
+      </details>
+      <p class="links"><a href="../">アプリの紹介</a><a href="../privacy/">プライバシーポリシー</a><a href="../support/">サポート</a><a href="/">nononono.jp</a></p>
+    </div>
+  </section>
+</main>
+<noscript><p class="noscript">地図の表示には JavaScript が必要です。</p></noscript>
+<script src="leaflet/leaflet.js"></script>
+<script src="routes.js"></script>
+</body>
+</html>

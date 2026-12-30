@@ -1,0 +1,45 @@
+:root{--ink:#1c1c1c;--muted:#526d79;--shu:#c03a1e;--paper:#f5efe0;--card:#fffdf8;--line:#ddd3bd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.7;-webkit-text-size-adjust:100%;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Helvetica Neue",Arial,sans-serif}
+a{color:var(--shu)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--shu);outline-offset:2px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px;padding:0 16px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);font-weight:700;text-decoration:none}
+.brand img{border-radius:7px}
+h1{font-size:1rem;margin:0;font-weight:600;color:var(--muted)}
+/* 縦長の画面: 地図を上に固定し、一覧だけが下を流れる */
+.map-area{position:sticky;top:0;z-index:1;height:46vh;height:46svh;border-bottom:1px solid var(--line)}
+#map{height:100%;background:#e9e4d6;z-index:0}
+.panel{padding:14px 16px 48px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tabs button,#whole{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.tabs button[aria-pressed=true]{background:var(--shu);border-color:var(--shu);color:#fff;font-weight:700}
+#summary{margin:.8em 0 .5em}
+#whole{width:100%}
+#sections{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
+#sections button{display:grid;grid-template-columns:1fr auto;gap:0 12px;width:100%;min-height:56px;padding:9px 8px;text-align:left;
+  background:none;border:0;border-bottom:1px solid var(--line);align-items:center}
+#sections button[aria-pressed=true]{background:var(--card);box-shadow:inset 4px 0 0 var(--shu)}
+#sections .name{font-weight:600}
+#sections .km{font-variant-numeric:tabular-nums}
+#sections .sub{grid-column:1/-1;color:var(--muted);font-size:.82rem}
+.notes{margin-top:28px;font-size:.9rem}
+.notes h2{font-size:1rem;margin:1.6em 0 .2em}
+.notes details p{font-size:.78rem;overflow-wrap:anywhere}
+.notes summary{min-height:44px;display:list-item;padding:9px 0;cursor:pointer}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.noscript{padding:16px}
+.shukuba-label{background:rgba(255,253,248,.92);border:1px solid var(--line);box-shadow:none;color:var(--ink);padding:1px 6px;font-weight:600}
+.shukuba-label:before{display:none}
+.leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px}
+.leaflet-control-layers label{min-height:36px;display:flex;align-items:center;font-size:.95rem}
+@media (min-width:860px){
+  html,body{height:100%}
+  body{display:flex;flex-direction:column}
+  main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 380px}
+  .map-area{position:static;height:auto;border:0;border-right:1px solid var(--line)}
+  .panel{overflow-y:auto}
+}
